@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MSN Academy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-gradient-to-r from-[#001F54] to-red-600 text-white font-sans">
+  
+    
+    <header class="bg-[#070e1a] bg-opacity-60 border-b border-white/10">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3"
+      >
+       
+        <div class="flex items-center space-x-2">
+          <img
+            src="images/msnlogo.png"
+            alt="MSN Academy Logo"
+            class="h-10 w-auto"
+          />
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-gray-400 hover:text-white">Home</a>
+          <a href="course.html" class="text-gray-400 hover:text-white"
+            >Courses</a
+          >
+          <a href="certificate.html" class="text-gray-400 hover:text-white">Certificate</a>
+          <a href="contact.html" class="text-gray-400 hover:text-white">Contact Us </a>
+        </nav>
+       
+
+          <a
+            href="https://forms.gle/c82S9HnVPQCKf1vE8"
+            class="px-4 py-1 rounded-full border border-white/20 hover:border-white/40"
+            >Apply Here</a
+          >
+        </div>
+
+      
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            class="w-6 h-6 text-white"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16m-7 6h7"
+            />
+          </svg>
+        </button>
+      </div>
+
+    
+      <div id="mobile-menu" class="hidden px-4 pb-4 md:hidden">
+        <a href="index.html" class="block py-2 text-gray-400 hover:text-white">Home</a>
+        <a href="course.html" class="block py-2 text-gray-400 hover:text-white"
+          >Courses</a
+        >
+        <a href="certificate.html" class="block py-2 text-gray-400 hover:text-white"
+          >Certificate</a
+        >
+        <a href="contact.html" class="block py-2 text-gray-400 hover:text-white"
+          >Contact Us</a
+        >
+        <div class="flex space-x-2 mt-2">
+         <a
+            href="https://forms.gle/c82S9HnVPQCKf1vE8"
+            class="px-4 py-1 rounded-full border border-white/20 hover:border-white/40"
+            >Apply Here</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[75vh] flex items-center overflow-hidden">
+     
+      <div
+        class="absolute inset-0 bg-cover bg-center"
+        style="background-image: url('images/bg.png')"
+      ></div>
+      <div class="absolute inset-0 bg-[#0b1320]/60"></div>
+
+
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-4 w-full flex justify-start"
+      >
+        <div class="max-w-lg text-left">
+          <p
+            class="uppercase tracking-wider font-sans text-3xl text-gray-300 mt-6"
+          >
+            MSN Academy
+          </p>
+          <h1 id="typewriter" class="text-3xl md:text-4xl font-bold"></h1>
+
+          <p class="text-white mt-6">
+            Join our academy today and unlock premium learning tools, expert
+            mentorship, and hands-on projects to put your new skills into action
+          </p>
+            <a href="https://forms.gle/c82S9HnVPQCKf1vE8" target="_blank">
+          <button 
+            id="enroll-btn"
+            class="inline-block mt-6 px-6 py-3 rounded-lg bg-gradient-to-r from-red-600 to-red-600 hover:brightness-110 font-bold shadow-lg"
+          >
+            Enroll now
+          </button>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="bg-white text-gray-600 body-font">
+      <div
+        class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center"
+      >
+        <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0">
+          <img
+            class="object-cover rounded-lg shadow-lg"
+            alt="hero"
+            src="images/team.jpg"
+          />
+        </div>
+        <div
+          class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center"
+        >
+          <h1
+            class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900"
+          >
+            Empower Your Future
+            <br class="hidden lg:inline-block" />with MSN Academy
+          </h1>
+          <p class="mb-8 leading-relaxed text-black">
+            MSN Academy strives to be a leading nation-building institution,
+            equipping individuals with in-demand tech skills, an innovative
+            mindset, and the drive to shape Pakistan’s future and beyond. We
+            deliver high-quality, affordable education that bridges the gap
+            between academia and industry, producing job-ready professionals
+            through hands-on learning, expert mentorship, and real-world
+            projects. Guided by our core values of integrity and transparency,
+            innovation and excellence, student-centric growth, diversity and
+            inclusion, and empowerment through knowledge, we are committed to
+            developing skilled, confident, and future-ready leaders.
+          </p>
+          <div class="flex justify-center">
+           <button class="text-blue-900 underline text-lg hover:text-blue-700">
+  Learn More
+</button>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="text-gray-600 body-font bg-white p-8">
+      <div class="container px-5 py-8 mb-16 mx-auto">
+       
+        <div class="mb-16 text-center">
+          <h1
+            class="sm:text-4xl text-xl font-medium title-font mb-8 text-black"
+          >
+            Explore Our Comprehensive Course Offerings
+          </h1>
+          <p class="max-w-2xl mx-auto leading-relaxed text-gray-600">
+            At MSN Academy, we provide a diverse range of courses designed to
+            equip you with the skills needed for success in the digital world.
+            Whether you're a beginner or looking to enhance your expertise, we
+            have something for everyone.
+          </p>
+
+          
+        </div>
+
+        <!-- Cards -->
+        <div class="flex flex-wrap -m-4">
+          <!-- Card 1 -->
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/c1.png"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  UI/UX Designs
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                  <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/c2.jpg"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  Web Development
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                  <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/c3.jpg"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  Mobile App Development
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                   <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a
+            href="course.html"
+            class="inline-block text-black font-medium rounded transition"
+          >
+            View More >
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="bg-white body-font">
+      <div
+        class="container flex px-6 py-6 md:flex-row-reverse flex-col items-center md:items-center gap-40 justify-center"
+      >
+       
+
+        <img
+          class="rounded shadow-md max-w-full mb-30 md:max-w-sm"
+          alt="hero"
+          src="images/ms.jpg"
+        />
+
+        <div class="md:w-1/2 w-full justify-center">
+          <!-- Top Heading -->
+          <h1
+            class="title-font sm:text-3xl text-2xl mb-8 font-medium text-black leading-snug"
+          >
+            Meet Muhammad Suleman: Visionary Leader of MSN Academy
+          </h1>
+
+          <p class="mb-10 leading-relaxed text-sm font-medium text-black">
+            Muhammad Suleman, Founder & CEO of MSN Academy, leverages his
+            expertise in data analysis and digital technologies to empower
+            freelancers and developers in Pakistan. He enhanced his skills
+            through a data analytics internship at Systems Limited.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 w-full mb-3">
+            <h1 class="text-3xl font-semibold text-black">Vision</h1>
+            <h1 class="text-3xl font-semibold text-black">Experience</h1>
+          </div>
+
+         
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 w-full text-sm">
+            <p class="text-black">
+              Empowering youth through practical, job-ready skills.
+            </p>
+            <p class="text-black">
+              Mentoring in Python, data analysis, and freelancing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="text-black bg-white body-font">
+      <div class="container px-5 py-24 mx-auto">
+   
+        <div class="flex flex-wrap w-full mb-12 text-center">
+          <div class="w-full">
+            <h1
+              class="sm:text-3xl text-4xl font-semibold title-font mb-2 text-black"
+            >
+              Stand Out in Learning
+            </h1>
+
+            <p
+              class="mt-4 leading-relaxed text-black font-medium max-w-2xl mx-auto"
+            >
+              Discover the Future of Digital Skills Training
+            </p>
+          </div>
+        </div>
+
+       
+        <div class="flex flex-wrap -m-4 mt-12">
+     
+          <div class="lg:w-1/2 w-full p-4">
+            <div
+              class="bg-gray-200 rounded-lg h-full flex flex-col lg:flex-row"
+            >
+              
+              <img
+                class="lg:w-1/2 w-full h-64 lg:h-auto object-cover rounded-l-lg"
+                src="images/t1.avif"
+                alt="content"
+              />
+       
+              <div
+                class="p-6 flex flex-col justify-center items-center lg:w-1/2 text-center"
+              >
+                <h3
+                  class="tracking-widest text-black text-xs font-bold text-lg title-font mb-2"
+                >
+                  Unique
+                </h3>
+                <h2 class="text-2xl text-gray-900 font-medium title-font mb-2">
+                  Why Choose MSN Academy?
+                </h2>
+                <p class="leading-relaxed text-base">
+                  Personal mentorship sets us apart from competitors by
+                  providing tailored guidance, practical insights, and
+                  continuous support to help you achieve your goals faster and
+                  with greater confidence.
+                </p>
+                <button
+                  class="text-black font-medium text-lg px-4 mt-6 py-2 transition"
+                >
+                  Learn more >
+                </button>
+              </div>
+            </div>
+          </div>
+
+  
+          <div class="lg:w-1/4 md:w-1/2 w-full p-4">
+            <div
+              class="bg-gray-200 rounded-lg h-full flex flex-col justify-between text-center"
+            >
+              <div class="p-6">
+                <h3
+                  class="tracking-widest text-black text-lg font-medium title-font"
+                >
+                  Innovative
+                </h3>
+                <h2 class="text-lg text-gray-900 font-medium title-font mb-4">
+                  Competitive Edge
+                </h2>
+                <p class="leading-relaxed text-base">
+                  Hands-on projects enhance real-world skills.
+                </p>
+                <button
+                  class="text-black font-medium text-lg px-4 py-2 transition"
+                >
+                  Enroll >
+                </button>
+              </div>
+              <img
+                class="rounded-b-lg w-full object-cover object-center h-48"
+                src="images/t2.jpg"
+                alt="content"
+              />
+            </div>
+          </div>
+
+        
+          <div class="lg:w-1/4 md:w-1/2 w-full p-4">
+            <div
+              class="bg-gray-200 rounded-lg h-full flex flex-col justify-between text-center"
+            >
+              <div class="p-6">
+                <h3
+                  class="tracking-widest text-black text-lg font-medium title-font"
+                >
+                  Expert
+                </h3>
+                <h2 class="text-lg text-gray-900 font-medium title-font mb-4">
+                  Join Us
+                </h2>
+                <p class="leading-relaxed text-base">
+                  Transform your career with our courses.
+                </p>
+                <button
+                  class="text-black font-medium text-lg px-4 py-2 transition"
+                >
+                  Start >
+                </button>
+              </div>
+              <img
+                class="rounded-b-lg w-full object-cover object-center h-48"
+                src="images/t3.jpg"
+                alt="content"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="text-black bg-white body-font">
+      <div class="container px-5 pt-8 pb-16 mx-auto">
+        <div class="flex flex-col text-center w-full mb-8">
+          <h1
+            class="sm:text-3xl text-2xl font-semibold title-font mb-8 text-black"
+          >
+            Our Mangement Team
+          </h1>
+          <p class="lg:w-2/3 mx-auto leading-relaxed text-black font-medium">
+            Meet our dedicated management team driving growth and innovation.
+          </p>
+        </div>
+        <div class="flex flex-wrap -m-2">
+         <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/ms.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Muhammad Suleman
+      </h2>
+      <p class="text-gray-700">Founder & CEO</p>
+
+     
+      <p class="text-gray-600 text-sm mt-2">
+       Passionate about mentoring in data science and freelancing.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+       
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr1.png"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Rija Khan
+      </h2>
+      <p class="text-gray-700">HR Admin</p>
+
+   
+      <p class="text-gray-600 text-sm mt-2">
+       Expert in employee relations and administrative HR processes
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr2.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Ashba Azeem
+      </h2>
+      <p class="text-gray-700">Content manager</p>
+
+      <p class="text-gray-600 text-sm mt-2">
+      Specializes in managing and creating engaging digital content.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr3.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+      Haadya Khan
+      </h2>
+      <p class="text-gray-700">Content Marketing Member</p>
+
+
+      <p class="text-gray-600 text-sm mt-2">
+      Creates and promotes engaging content to boost brand awareness and audience engagement.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+         
+         
+              <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr4.avif"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Daniyal Ahmed
+      </h2>
+      <p class="text-gray-700">Development Lead</p>
+
+    
+      <p class="text-gray-600 text-sm mt-2">
+   Proficient in software development and system architecture design
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+        
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr5.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+      Lariab Ali
+      </h2>
+      <p class="text-gray-700">Strategic Finance Lead</p>
+
+      <p class="text-gray-600 text-sm mt-2">
+       Guiding students in building successful freelancing careers..
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+       
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+         
+          
+          
+  
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr6.webp"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Najm Ur Rehman
+      </h2>
+      <p class="text-gray-700">Technical Mentor</p>
+
+
+      <p class="text-gray-600 text-sm mt-2">
+      Guides learners in mastering technical skills and real-world projects.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+      
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+    </section>
+
+      <section class="text-black bg-white body-font">
+      <div class="container px-5 pt-8 pb-16 mx-auto">
+        <div class="flex flex-col text-center w-full mb-8">
+          <h1
+            class="sm:text-3xl text-2xl font-semibold title-font mb-8 text-black"
+          >
+         Trainer Team
+          </h1>
+        
+        </div>
+        <div class="flex flex-wrap -m-2">
+         <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/tr1.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Muhammad Furqan
+      </h2>
+      <p class="text-gray-700">Full Stack Graphic Trainer</p>
+
+      <p class="text-gray-600 text-sm mt-2">
+      Trains learners in creative and technical graphic design skills
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+       
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/tr2.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+       Bissam Akbar
+      </h2>
+      <p class="text-gray-700">Digital Marketing Trainer</p>
+
+   
+      <p class="text-gray-600 text-sm mt-2">
+     Trains learners in strategies and tools for effective online marketing.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/tr3.avif"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+        Fizza Khokhar
+      </h2>
+      <p class="text-gray-700">Full Stack Developer | Frontend Trainer</p>
+
+      
+      <p class="text-gray-600 text-sm mt-2">
+      Develops end-to-end web solutions and trains learners in frontend technologies.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr6.webp"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+      Najm Ur Rehman
+      </h2>
+      <p class="text-gray-700">Full Stack Developer | App Dev Trainerr</p>
+
+    
+      <p class="text-gray-600 text-sm mt-2">
+      Builds complete web solutions and trains learners in app development.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+         
+         
+              <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/ms.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+       Muhammad Suleman Nagri
+      </h2>
+      <p class="text-gray-700">Data Analyst Trainer</p>
+
+      
+      <p class="text-gray-600 text-sm mt-2">
+  Trains learners in data analysis, visualization, and interpretation for informed decision-making.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+        
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/hr4.avif"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+      Daniyal Ahmed
+      </h2>
+      <p class="text-gray-700">Frontend Trainer</p>
+
+  
+      <p class="text-gray-600 text-sm mt-2">
+      Trains learners in designing and developing responsive, user-friendly web interfaces
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+         
+          
+          
+  
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/tr4.webp"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+       Shahmir Sandhu
+      </h2>
+      <p class="text-gray-700">MERN Backend Trainer</p>
+
+      <p class="text-gray-600 text-sm mt-2">
+      Trains learners in building and managing backend systems using the MERN stack.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/tr5.jpg"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+       Syed Abdul Wahab
+      </h2>
+      <p class="text-gray-700">Competitive Programming Trainer</p>
+
+      <p class="text-gray-600 text-sm mt-2">
+   Trains learners in problem-solving, algorithms, and coding skills for programming competitions.
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+       
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+                <div class="p-2 lg:w-1/3 md:w-1/2 w-full">
+  <div
+    class="h-full flex items-center   p-4 rounded-lg"
+  >
+    <img
+      alt="team"
+      class="w-16 h-16 bg-gray-100 object-cover object-center flex-shrink-0 rounded-full mr-4"
+      src="images/tr6.webp"
+    />
+    <div class="flex-grow">
+      <h2 class="text-black title-font font-medium">
+       Faseeh Siddique
+      </h2>
+      <p class="text-gray-700">Python Programming Trainer</p>
+
+      <p class="text-gray-600 text-sm mt-2">
+     
+      </p>
+
+      <div class="flex space-x-3 mt-3">
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          class="text-blue-700 hover:text-blue-900"
+        >
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+
+        
+        <a
+          href="#"
+          class="text-gray-500 hover:text-black"
+          aria-label="Twitter X"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M389.2 48H312l-96.6 159.6L126.7 48H16l157.4 228.4L16 464h86.1l96.7-159.9 96.6 159.9h110.7L268.6 285.8 389.2 48z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          class="text-blue-600 hover:text-blue-800"
+        >
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+    </section>
+    
+<section class="w-full py-12 bg-white text-center">
+  <div class="container mx-auto px-6">
+    <h1 class="text-3xl md:text-3xl font-awesome text-black mb-4">
+     Open positions
+    </h1>
+    <p class="text-lg md:text-xl text-black mb-6 max-w-2xl mx-auto">
+     Start Your Learning Journey Today 
+    </p>
+    <a href="position.html" class="bg-blue-900 hover:bg-blue-800 text-white px-6 py-3 rounded-lg font-medium">
+    Open positions
+    </a>
+  </div>
+</section>
+
+<!-- Hero Section -->
+<section 
+  class="relative bg-cover bg-center bg-no-repeat" 
+  style="background-image: url('images/bg2.jpg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+ 
+  <div class="relative container mx-auto px-6 py-24 flex flex-col items-start text-left text-white">
+    
+   
+    <h1 class="text-4xl md:text-3xl font-medium mb-4">Start Your Learning Journey Today</h1>
+    
+    
+    <p class="text-lg md:text-lg mb-6 max-w-xl">
+    Join our courses to gain practical skills and boost your career in the digital world.
+    </p>
+
+    
+    <div class="flex space-x-4">
+      <a href="#" class="bg-red-700 hover:bg-red-800 text-white px-6 py-3 rounded-lg font-medium">Enorll</a>
+      <a href="#" class="bg-blue-100 bg-opacity-40  text-white px-6 py-3 rounded-lg font-medium">Contact</a>
+    </div>
+
+  </div>
+</section>
+<footer class="bg-gray-900 text-white body-font">
+  <div class="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
+    
+    <!-- Logo -->
+    <a class="flex title-font font-medium items-center md:justify-start justify-center text-white">
+      <img src="images/msnlogo.png" alt="Logo" class="w-10 h-10 rounded-full  p-1">
+      <span class="ml-3 text-lg font-semi text-white">MSN Academy</span>
+    </a>
+
+    <p class="text-sm text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-700 sm:py-2 sm:mt-0 mt-4">
+      © 2025 MSN Academy —
+      <a href="https://twitter.com/" class="text-white hover:text-white ml-1" rel="noopener noreferrer" target="_blank"> @All rights reserved.</a>
+    </p>
+
+    <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
+      <a class="text-white hover:text-white  cursor-pointer ">
+      
+        <svg fill="currentColor" stroke="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+      </a>
+      <a class="ml-3 text-white hover:text-white  cursor-pointer">
+       
+        <svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18.244 2.25h3.298l-7.197 8.215 8.455 11.285H16.38l-5.27-6.91-6.033 6.91H1.78l7.663-8.765L1.27 2.25h7.047l4.736 6.223 5.19-6.223z"/>
+        </svg>
+      </a>
+      <a class="ml-3 text-white hover:text-white  cursor-pointer">
+       
+        <svg fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+          <path d="M16 11.37A4 4 0 1112.63 8a4 4 0 013.37 3.37z"/>
+          <circle cx="17.5" cy="6.5" r="1.5"/>
+        </svg>
+      </a>
+      <a class="ml-3 text-white hover:text-white  cursor-pointer hover:text-blue-600">
+      
+        <svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+          <circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+    </span>
+  </div>
+</footer>
+
+
+
+    <script src="main.js"></script>
+  </body>
+</html>

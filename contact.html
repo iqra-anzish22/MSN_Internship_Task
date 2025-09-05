@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gradient-to-r from-[#001F54] to-red-600 text-white font-sans">
+    <header class="bg-[#070e1a] bg-opacity-60 border-b border-white/10">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3"
+      >
+        <div class="flex items-center space-x-2">
+          <img
+            src="images/msnlogo.png"
+            alt="MSN Academy Logo"
+            class="h-10 w-auto"
+          />
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-gray-400 hover:text-white">Home</a>
+          <a href="course.html" class="text-gray-400 hover:text-white"
+            >Courses</a
+          >
+          <a href="certificate.html" class="text-gray-400 hover:text-white"
+            >Certificate</a
+          >
+          <a href="contact.html" class="text-gray-400 hover:text-white"
+            >Contact Us
+          </a>
+        </nav>
+
+        <div class="hidden md:flex space-x-2">
+          <a
+            href="https://forms.gle/c82S9HnVPQCKf1vE8"
+            target="_blank"
+            class="px-4 py-1 rounded-full border border-white/20 hover:border-white/40"
+            >Apply Here</a
+          >
+        </div>
+
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            class="w-6 h-6 text-white"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16m-7 6h7"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="mobile-menu" class="hidden px-4 pb-4 md:hidden">
+        <a href="index.html" class="block py-2 text-gray-400 hover:text-white"
+          >Home</a
+        >
+        <a href="course.html" class="block py-2 text-gray-400 hover:text-white"
+          >Courses</a
+        >
+        <a
+          href="certificate.html"
+          class="block py-2 text-gray-400 hover:text-white"
+          >Certificate</a
+        >
+        <a href="contact.html" class="block py-2 text-gray-400 hover:text-white"
+          >Contact Us</a
+        >
+        <div class="flex space-x-2 mt-2">
+          <a
+            href="https://forms.gle/c82S9HnVPQCKf1vE8"
+            target="_blank"
+            class="px-4 py-1 rounded-full border border-white/20 hover:border-white/40"
+            >Apply Here</a
+          >
+        </div>
+      </div>
+    </header>
+    <section class="relative min-h-[75vh] flex items-center overflow-hidden">
+      <div
+        class="absolute inset-0 bg-cover bg-center"
+        style="background-image: url('images/contact-bg-min.png')"
+      ></div>
+      <div class="absolute inset-0 bg-[#0b1320]/60"></div>
+
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-4 w-full flex justify-start"
+      >
+        <div class="max-w-lg text-left">
+          <p
+            class="uppercase tracking-wider font-sans text-3xl text-gray-300 mt-6"
+          >
+            MSN Academy
+          </p>
+          <h1 id="typewriter" class="text-3xl md:text-4xl font-bold">
+            Connect With Us
+          </h1>
+
+          <p class="text-white mt-6 font-awesome">
+            Explore how to connect with us for support, collaboration, or any
+            inquiries. we're here to help you grow
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="min-h-screen bg-white dark:bg-gray-900">
+      <div class="container px-4 sm:px-6 py-10 mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:-mx-10">
+          <div class="lg:w-1/2 lg:mx-10">
+            <h1
+              class="text-3xl sm:text-4xl font-semibold text-black capitalize dark:text-white"
+            >
+              Let’s talk
+            </h1>
+
+            <p class="mt-4 text-gray-800 dark:text-gray-700 text-lg">
+              Ask us everything and we would love to hear from you
+            </p>
+
+            <form class="mt-8 sm:mt-12">
+              <div class="flex flex-col md:flex-row -mx-2 md:items-center">
+                <div class="flex-1 px-2">
+                  <label
+                    class="block mb-2 text-sm text-black dark:text-black font-medium"
+                    >Full Name</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="John Doe"
+                    class="block w-full px-4 py-3 mt-2 text-black placeholder-gray-700 bg-white border border-black rounded-md dark:bg-gray-900 dark:text-gray-700 dark:border-gray-800 focus:border-black focus:ring focus:ring-blue-40 focus:outline-none focus:ring-opacity-40"
+                  />
+                </div>
+
+                <div class="flex-1 px-2 mt-4 md:mt-0">
+                  <label
+                    class="block mb-2 text-sm text-black dark:text-black font-medium"
+                    >Email address</label
+                  >
+                  <input
+                    type="email"
+                    placeholder="johndoe@example.com"
+                    class="block w-full px-4 py-3 mt-2 text-black placeholder-gray-700 bg-white border border-black rounded-md dark:bg-gray-900 dark:text-gray-700 dark:border-gray-800 focus:border-black focus:ring focus:ring-blue-40 focus:outline-none focus:ring-opacity-40"
+                  />
+                </div>
+              </div>
+
+              <div class="w-full mt-4">
+                <label
+                  class="block mb-2 text-sm text-black dark:text-black font-medium"
+                  >Message</label
+                >
+                <textarea
+                  placeholder="Message"
+                  class="block w-full h-32 md:h-48 px-4 py-3 mt-2 text-black placeholder-gray-700 bg-white border border-black rounded-md dark:bg-gray-900 dark:text-gray-700 dark:border-gray-800 focus:border-black focus:ring focus:ring-blue-40 focus:outline-none focus:ring-opacity-40"
+                ></textarea>
+              </div>
+
+              <button
+                class="w-auto px-6 py-3 mt-4 text-white font-medium tracking-wide text-white bg-blue-950 rounded-md hover:bg-blue-800 focus:outline-none focus:ring focus:ring-blue-300 focus:ring-opacity-50"
+              >
+                Send
+              </button>
+            </form>
+          </div>
+
+          <div
+            class="mt-10 lg:mt-0 lg:w-1/2 lg:mx-10 flex flex-col items-center"
+          >
+            <img
+              class="object-cover rounded-full w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96"
+              src="images/to.png"
+              alt="contact image"
+            />
+            <div class="mt-6 space-y-6 md:mt-8">
+              <p class="flex items-start cursor-pointer hover:text-blue-600">
+                <svg
+                  class="w-6 h-6 text-blue-900 dark:text-blue-800"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M3 5a2 2 0 012-2h3.28l1.5 4.5-2.26 1.13a11 11 0 005.52 5.52l1.13-2.26 4.5 1.5V19a2 2 0 01-2 2H19c-7.28 0-13-6.27-13-14V5z"
+                  />
+                </svg>
+                <span class="ml-3 text-gray-950 dark:text-gray-800 font-sans"
+                  >+92 324 8290853</span
+                >
+              </p>
+
+              <p class="flex items-start cursor-pointer hover:text-blue-600">
+                <svg
+                  class="w-6 h-6 text-blue-950 dark:text-blue-800"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                  />
+                </svg>
+                <span class="ml-3 text-gray-900 dark:text-gray-800 font-sans"
+                  >msn.academy269@gmail.com
+                </span>
+              </p>
+            </div>
+
+            <div class="mt-8 w-full text-center">
+              <h3
+                class="text-gray-900 dark:text-gray-600 font-medium cursor-pointer hover:text-blue-600"
+              >
+                Follow us
+              </h3>
+              <div class="flex justify-center mt-4 space-x-4">
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-blue-500 transition-colors duration-300"
+                >
+                  <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+                    <path d="..." />
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-blue-500 transition-colors duration-300"
+                >
+                  <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+                    <path d="..." />
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-blue-500 transition-colors duration-300"
+                >
+                  <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+                    <path d="..." />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="bg-white dark:bg-gray-900 py-12">
+      <div class="container px-4 sm:px-6 mx-auto text-center">
+        <h2
+          class="text-3xl sm:text-4xl font-semibold text-black dark:text-white"
+        >
+          Your Feedback Matters
+        </h2>
+        <p class="mt-3 text-gray-700 dark:text-gray-400">
+          Share your thoughts and help us improve our academy experience.
+        </p>
+
+        <form class="mt-8 max-w-2xl mx-auto">
+          <div class="flex flex-col">
+            <label
+              class="block mb-2 text-sm text-black dark:text-white font-medium text-left"
+              >Your Name</label
+            >
+            <input
+              type="text"
+              placeholder="John Doe"
+              class="block w-full px-4 py-3 mb-4 text-black placeholder-gray-700 bg-white border border-black rounded-md focus:border-black focus:ring focus:ring-blue-300 focus:outline-none focus:ring-opacity-40"
+            />
+
+            <label
+              class="block mb-2 text-sm text-black dark:text-white font-medium text-left"
+              >Your Feedback</label
+            >
+            <textarea
+              placeholder="Write your feedback here..."
+              class="block w-full h-32 px-4 py-3 mb-4 text-black placeholder-gray-700 bg-white border border-black rounded-md focus:border-black focus:ring focus:ring-blue-300 focus:outline-none focus:ring-opacity-40"
+            ></textarea>
+
+            <button
+              class="w-auto px-6 py-3 text-white font-medium tracking-wide bg-blue-950 rounded-md hover:bg-blue-800 focus:outline-none focus:ring focus:ring-blue-300 focus:ring-opacity-50"
+            >
+              Submit Feedback
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white body-font">
+      <div
+        class="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col"
+      >
+        <!-- Logo -->
+        <a
+          class="flex title-font font-medium items-center md:justify-start justify-center text-white"
+        >
+          <img
+            src="images/msnlogo.png"
+            alt="Logo"
+            class="w-10 h-10 rounded-full p-1"
+          />
+          <span class="ml-3 text-lg font-semi text-white">MSN Academy</span>
+        </a>
+
+        <p
+          class="text-sm text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-700 sm:py-2 sm:mt-0 mt-4"
+        >
+          © 2025 MSN Academy —
+          <a
+            href="https://twitter.com/"
+            class="text-white hover:text-white ml-1"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            @All rights reserved.</a
+          >
+        </p>
+
+        <span
+          class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start"
+        >
+          <a class="text-white hover:text-white cursor-pointer">
+            <svg
+              fill="currentColor"
+              stroke="currentColor"
+              class="w-5 h-5"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              />
+            </svg>
+          </a>
+          <a class="ml-3 text-white hover:text-white cursor-pointer">
+            <svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+              <path
+                d="M18.244 2.25h3.298l-7.197 8.215 8.455 11.285H16.38l-5.27-6.91-6.033 6.91H1.78l7.663-8.765L1.27 2.25h7.047l4.736 6.223 5.19-6.223z"
+              />
+            </svg>
+          </a>
+          <a class="ml-3 text-white hover:text-white cursor-pointer">
+            <svg
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="w-5 h-5"
+              viewBox="0 0 24 24"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8a4 4 0 013.37 3.37z" />
+              <circle cx="17.5" cy="6.5" r="1.5" />
+            </svg>
+          </a>
+          <a
+            class="ml-3 text-white hover:text-white cursor-pointer hover:text-blue-600"
+          >
+            <svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"
+              />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body 
+ class="bg-gradient-to-r from-[#001F54] to-red-600 text-white font-sans">
+
+  
+   
+    <header class="bg-[#070e1a] bg-opacity-60 border-b border-white/10">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3"
+      >
+      
+        <div class="flex items-center space-x-2">
+          <img
+            src="images/msnlogo.png"
+            alt="MSN Academy Logo"
+            class="h-10 w-auto"
+          />
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-gray-400 hover:text-white">Home</a>
+          <a href="course.html" class="text-gray-400 hover:text-white"
+            >Courses</a
+          >
+          <a href="certificate.html" class="text-gray-400 hover:text-white">Certificate</a>
+          <a href="contact.html" class="text-gray-400 hover:text-white">Contact Us </a>
+        </nav>
+
+      
+        <div class="hidden md:flex space-x-2">
+         <a
+            href="https://forms.gle/c82S9HnVPQCKf1vE8" target="_blank"
+            class="px-4 py-1 rounded-full border border-white/20 hover:border-white/40"
+            >Apply Here</a
+          >
+        </div>
+
+      
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            class="w-6 h-6 text-white"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16m-7 6h7"
+            />
+          </svg>
+        </button>
+      </div>
+
+     
+      <div id="mobile-menu" class="hidden px-4 pb-4 md:hidden">
+        <a href="index.html" class="block py-2 text-gray-400 hover:text-white">Home</a>
+        <a href="course.html" class="block py-2 text-gray-400 hover:text-white"
+          >Courses</a
+        >
+        <a href="certificate.html" class="block py-2 text-gray-400 hover:text-white"
+          >Certificate</a
+        >
+        <a href="contact.html" class="block py-2 text-gray-400 hover:text-white"
+          >Contact Us</a
+        >
+        <div class="flex space-x-2 mt-2">
+         <a
+            href="https://forms.gle/c82S9HnVPQCKf1vE8" target="_blank"
+            class="px-4 py-1 rounded-full border border-white/20 hover:border-white/40"
+            >Apply Here</a
+          >
+        </div>
+      </div>
+    </header>
+
+    
+    <section class="relative min-h-[75vh] flex items-center overflow-hidden">
+      
+      <div
+        class="absolute inset-0 bg-cover bg-center"
+        style="background-image: url('images/bg.png')"
+      ></div>
+      <div class="absolute inset-0 bg-[#0b1320]/60"></div>
+
+      
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-4 w-full flex justify-start"
+      >
+        <div class="max-w-lg text-left">
+          <p
+            class="uppercase tracking-wider font-sans text-3xl text-gray-300 mt-6"
+          >
+            MSN Academy
+          </p>
+          <h1 id="typewriter" class="text-3xl md:text-4xl font-bold"> Master the Skills to Shape Your Future</h1>
+
+          <p class="text-white mt-6">
+            Explore our diverse courses designed to elevate your digital skills and career opportunities.
+          </p>
+          <a href="https://forms.gle/c82S9HnVPQCKf1vE8" target="_blank">
+          <button
+            id="enroll-btn"
+            class="inline-block mt-6 px-6 py-3 rounded-lg bg-gradient-to-r from-red-600 to-red-600 hover:brightness-110 font-bold shadow-lg"
+          >
+            Enroll now
+          </button>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+<section class="text-gray-600 body-font bg-white p-8">
+      <div class="container px-5 py-8 mb-16 mx-auto">
+       
+        <div class="mb-16 text-center">
+          <h1
+            class="sm:text-4xl text-xl font-medium title-font mb-8 text-black"
+          >
+            Explore Our Comprehensive Course Offerings
+          </h1>
+          <p class="max-w-2xl mx-auto leading-relaxed text-gray-600">
+            At MSN Academy, we provide a diverse range of courses designed to
+            equip you with the skills needed for success in the digital world.
+            Whether you're a beginner or looking to enhance your expertise, we
+            have something for everyone.
+          </p>
+
+          
+        </div>
+
+        <!-- Cards -->
+        <div class="flex flex-wrap -m-4">
+          <!-- Card 1 -->
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/cor1.jpg"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  Data Analyst
+
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                   <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/cor2.webp"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                 Python Programming
+
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                  <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/cor3.jpg"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  Generative Artificial Intelligence
+
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                  <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/cor4.webp"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  Digital Marketing with AI tools
+
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                   <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/cor5.jpg"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                 Frontend Development
+
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                    <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="xl:w-1/3 md:w-1/2 p-4">
+            <div
+              class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+            >
+              <img
+                class="h-40 w-full object-cover object-center"
+                src="images/cor6.jpg"
+                alt="Course Image"
+              />
+              <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-900 mb-2">
+                  MERN Stack
+                </h2>
+                <h3 class="text-gray-400 text-sm font-medium mb-6">
+                  📜 Professional Certificate
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="flex-1 px-4 py-2 bg-blue-950 text-white rounded hover:bg-blue-900"
+                  >
+                    Enroll Now
+                  </button>
+                                   <a href="https://youtube.com/playlist?list=PLZbMaGH5VmjXJXvoMK4LHcZGq83pLAM1A&si=4D3rH
+MrbG0GIlmjc" target="_blank">
+                  <button
+                    class="flex-1 px-4 py-2 bg-red-600 text-white rounded hover:bg-red-500" 
+                  >
+                    Watch Demo
+                  </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>    
+      </div>
+      <section class="container mx-auto px-5 py-10 ">
+
+  <div class="flex flex-col md:flex-row items-center md:items-start mb-10 gap-6">
+    <h1 class="text-3xl font-semibold text-black md:w-1/2">Discover Your Path to Digital  Mastery</h1>
+    <p class="text-black md:w-1/2 ">
+     At MSN Academy, we offer a structured approach to learning that combines theoretical knowledge with practical application. Our courses are designed to equip you with the skills needed to thrive in the digital landscape.
+
+    </p>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8">
+    <!-- Card 1 -->
+    <div class="text-center">
+      <img src="images/j3.jpg" alt="Image 1" class="rounded-lg shadow-md mx-auto">
+      <h2 class="text-xl font-semibold mt-4 text-black">Interactive Learning Modules for Real-World Skills</h2>
+      <p class="text-gray-800 mt-2">Each course includes hands-on projects to reinforce learning.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="text-center">
+      <img src="images/j2.avif" alt="Image 2" class="rounded-lg shadow-md mx-auto">
+      <h2 class="text-xl font-semibold mt-4 text-black">Personal Mentorship to Guide Your Journey</h2>
+      <p class="text-gray-800 mt-2">Our experienced mentors provide personalized guidance throughout your learning experience.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="text-center">
+      <img src="images/j1.avif" alt="Image 3" class="rounded-lg shadow-md mx-auto">
+      <h2 class="text-xl font-semibold mt-4 text-black">Join a Community of Aspiring Professionals</h2>
+      <p class="text-gray-800 mt-2">Collaborate with peers and industry experts as you learn.</p>
+    </div>
+  </div>
+</section>
+    </section>
+<section class="bg-white text-gray-600 body-font">
+  <div
+    class="container mx-auto flex px-2 py-12  md:flex-row flex-col items-center"
+  >
+  
+    <div
+      class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center"
+    >
+      <h1
+        class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900"
+      >
+        Unlock Your Potential with 
+        <br class="hidden lg:inline-block" />Personalized Mentorship
+      </h1>
+      <p class="mb-8 leading-relaxed text-black">
+       At MSN Academy, we believe in the power of personal mentorship and hands-on projects. Our experienced mentors guide you through real-world challenges, ensuring you gain practical skills that employers value.
+      </p>
+      
+    </div>
+
+   
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0">
+      <img
+        class="object-cover rounded-lg shadow-lg"
+        alt="hero"
+        src="images/team2.jpg"
+      />
+    </div>
+  </div>
+  <section class="bg-white text-gray-600 body-font">
+  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+    
+   
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0">
+      <img
+        class="object-cover rounded-lg shadow-lg"
+        alt="hero"
+        src="images/jo.jpg"
+      />
+    </div>
+
+    <div class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center">
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-black">
+        Ready to Start Your Journey?
+      </h1>
+      <p class="mb-8 leading-relaxed text-gray-600">
+        This is a sample paragraph where you can add your description about
+        the section. It explains your content briefly and looks clean with TailwindCSS.
+      </p>
+      <div class="flex gap-4">
+        <a  href="https://forms.gle/c82S9HnVPQCKf1vE8" target="_blank"> <button class="bg-blue-900 text-white py-2 px-6 rounded-lg hover:bg-blue-800">
+          Get Started
+        </button></a>
+        
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="bg-gray-900 text-white body-font">
+  <div class="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
+    
+  
+    <a class="flex title-font font-medium items-center md:justify-start justify-center text-white">
+      <img src="images/msnlogo.png" alt="Logo" class="w-10 h-10 rounded-full  p-1">
+      <span class="ml-3 text-lg font-semi text-white">MSN Academy</span>
+    </a>
+
+
+    <p class="text-sm text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-700 sm:py-2 sm:mt-0 mt-4">
+      © 2025 MSN Academy —
+      <a href="https://twitter.com/" class="text-white hover:text-white ml-1" rel="noopener noreferrer" target="_blank"> @All rights reserved.</a>
+    </p>
+
+   
+    <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
+      <a class="text-white hover:text-white  cursor-pointer ">
+        
+        <svg fill="currentColor" stroke="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+      </a>
+      <a class="ml-3 text-white hover:text-white  cursor-pointer">
+       
+        <svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18.244 2.25h3.298l-7.197 8.215 8.455 11.285H16.38l-5.27-6.91-6.033 6.91H1.78l7.663-8.765L1.27 2.25h7.047l4.736 6.223 5.19-6.223z"/>
+        </svg>
+      </a>
+      <a class="ml-3 text-white hover:text-white  cursor-pointer">
+      
+        <svg fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+          <path d="M16 11.37A4 4 0 1112.63 8a4 4 0 013.37 3.37z"/>
+          <circle cx="17.5" cy="6.5" r="1.5"/>
+        </svg>
+      </a>
+      <a class="ml-3 text-white hover:text-white  cursor-pointer hover:text-blue-600">
+     
+        <svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+          <circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+    </span>
+  </div>
+</footer>
+</section>
+
+</body>
+</html>
